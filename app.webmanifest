@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "شفع: ورقة كل يومين",
+  "short_name": "شفع",
+  "description": "حفظ القرآن بهدوء: كل يومين ورقة صغيرة من مصحف المدينة، يوم تحفظها ويوم تثبّتها.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e4e9ec",
+  "theme_color": "#e4e9ec",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "./icons/shot-1.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "ورقة اليوم" },
+    { "src": "./icons/shot-2.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "الحبر يلحق صوت القارئ" },
+    { "src": "./icons/shot-3.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "أوراقك بأغلفتها" },
+    { "src": "./icons/shot-4.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "المصحف كله على شاشة واحدة" }
+  ]
+}
